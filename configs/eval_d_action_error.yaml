@@ -1,0 +1,16 @@
+dataset:
+  repo_id: local/calvin_splitD
+  root: data/calvin_lerobot/splitD
+  revision: null
+
+models:
+  a_only: outputs/act_calvin_a/checkpoints/last/pretrained_model
+  abc_joint: outputs/act_calvin_abc/checkpoints/last/pretrained_model
+
+eval:
+  batch_size: 16
+  num_workers: 4
+  max_batches: null
+  device: cuda
+  output_json: outputs/eval/splitD_action_l1.json
+  output_csv: outputs/eval/splitD_action_l1_batches.csv
